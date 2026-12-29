@@ -50,7 +50,6 @@ The data files are **not included** in this repository because of their size. To
 
 ```
 ├── notebooks/     Jupyter notebooks
-├── thesis/        Thesis (PDF)
 ├── data/          Input data (not tracked)
 ├── requirements.txt
 └── README.md
