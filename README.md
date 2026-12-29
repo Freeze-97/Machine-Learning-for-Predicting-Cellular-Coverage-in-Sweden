@@ -68,8 +68,8 @@ The data files are **not included** in this repository because of their size. To
 ## Getting started
 
 ```bash
-git clone https://github.com/<username>/<repo>.git
-cd <repo>
+git clone https://github.com/Freeze-97/Machine-Learning-for-Predicting-Cellular-Coverage-in-Sweden.git
+cd Machine-Learning-for-Predicting-Cellular-Coverage-in-Sweden
 pip install -r requirements.txt   # Python 3.11
 jupyter notebook
 ```
